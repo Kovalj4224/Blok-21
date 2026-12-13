@@ -1,0 +1,212 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: gray;
+  color: white;
+  margin: 0;
+  line-height: 1.6;
+}
+h2 {
+  color: gold;
+  border-bottom: 3px solid tomato;
+  padding-bottom: 5px;
+}
+h3 { color: tomato; }
+a { color: gold; }
+a:hover { color: tomato; }
+
+header {
+  background-color: black;
+  padding: 20px 40px 0 40px;
+  border-bottom: 5px solid gold;
+  text-align: center;
+}
+header h1 {
+  margin: 0 0 15px 0;
+  color: gold;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+header nav ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 5px 0 20px 0;;
+}
+header nav li { display: inline-block; }
+header nav a {
+  display: block;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  text-transform: uppercase;
+  padding: 12px 20px;
+  border-top: 4px solid transparent;
+}
+header nav a:hover {
+  background-color: tomato;
+  color: black;
+  border-top: 4px solid gold;
+}
+header nav a.aktivna {
+  background-color: gold;
+  color: black;
+}
+
+.pocetna-slika {
+  position:absolute;
+  top:35%;
+  right:20%;
+  left:60%;
+  bottom:50%;
+
+}
+main {
+  width: 80%;
+  margin: 30px auto;
+  background-color: brown;
+  padding: 25px 35px;
+  border-left: 8px solid tomato;
+  border-right: 8px solid tomato;
+  box-shadow: 0 3px 10px black;
+}
+
+footer {
+  background-color: black;
+  color: gold;
+  text-align: center;
+  padding: 15px;
+  border-top: 5px solid tomato;
+  position: fixed;
+  bottom: 0px;
+  left: 0px;
+  right: 0px;
+}
+footer p { margin: 0; }
+
+table {
+  width: 80%;
+  border: 2px solid gold;
+  border-collapse: collapse;
+  margin-bottom: 15px;
+}
+th {
+  background-color: gold;
+  color: black;
+  text-align: left;
+  padding: 9px;
+  border: 1px solid black;
+}
+td {
+  text-align: left;
+  padding: 7px;
+  border: 1px solid gray;
+}
+tr:nth-child(even) td { background-color: brown; }
+tr:hover td { background-color: tomato; color: black; }
+
+.usluga {
+  border: 1px solid gray;
+  border-left: 5px solid tomato;
+  border-right: 5px solid tomato;
+  background-color: brown;
+  padding: 10px 20px;
+  margin-bottom: 15px;
+  overflow: hidden;
+  text-align: center;
+}
+.slika-fade {
+  float: center;
+  margin-top:10px;
+  margin-bottom:10px;
+}
+.slika-brada {
+  float: center;
+  margin-top:10px;
+  margin-bottom:10px;
+
+}
+.usluga:hover { background-color: brown; }
+.usluga p { margin: 4px 0; }
+
+#akcija {
+  border: 3px dashed gold;
+  padding: 10px 20px;
+  text-align: center;
+  font-weight: bold;
+  position: relative;
+}
+
+  .akcija-slika {
+  position: absolute;
+  top: 8%;
+  left: 92%;
+}
+
+.akcija-slika1 {
+  position: absolute;
+  top: 8%;
+  left: 1%;
+}
+
+
+label {
+  font-weight: bold;
+  color: gold;
+}
+input, select, textarea {
+  padding: 8px;
+  border: 2px solid tomato;
+  border-radius: 4px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+input:focus, select:focus, textarea:focus {
+  background-color: lightyellow;
+  outline: none;
+  border-color: gold;
+}
+input[type="submit"], input[type="reset"] {
+  background-color: tomato;
+  color: white;
+  font-weight: bold;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+input[type="submit"]:hover {
+  background-color: gold;
+  color: black;
+}
+input[type="reset"] {
+  background-color: black;
+  border-color: black;
+}
+input[type="reset"]:hover {
+  background-color: gold;
+  color: black;
+}
+
+img {
+  border: 3px solid tomato;
+  border-radius: 6px;
+}
+img:hover {
+  opacity: 0.85;
+  border-color: gold;
+}
+
+@keyframes pojavljivanje {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+main {
+  animation-name: pojavljivanje;
+  animation-duration: 1s;
+}
+
+@media (max-width: 600px) {
+  header { padding: 15px; }
+  header nav li { display: block; }
+  main {
+    width: 90%;
+    padding: 15px;
+  }
+  table { width: 100%; }
+}
